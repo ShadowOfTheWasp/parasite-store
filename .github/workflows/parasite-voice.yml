@@ -41,4 +41,4 @@ jobs:
         env:
           OMP_NUM_THREADS: '2'
           MKL_NUM_THREADS: '2'
-        run: node queue.mjs run
+        run: node drain.mjs
